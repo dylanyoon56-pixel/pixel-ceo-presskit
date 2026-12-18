@@ -1,0 +1,45 @@
+{
+  "name": "Pixel CEO",
+  "alternateNames": ["픽셀 CEO", "픽셀CEO", "Pixel CEO Game", "Pixel CEO: Business Tycoon"],
+  "disambiguation": "Independent iOS pixel-art business simulation mobile game by Dylan Yoon (Seoul). Unrelated to Google Pixel hardware or pixel.ceo.",
+  "developer": "Dylan Yoon",
+  "country": "South Korea",
+  "version": "1.0.4",
+  "releaseDateIOS": "2026-12-14",
+  "platforms": {
+    "ios": {
+      "status": "live",
+      "appStoreId": "6843341404",
+      "url": "https://apps.apple.com/app/pixel-ceo/id6843341404"
+    },
+    "android": {
+      "status": "coming_soon"
+    }
+  },
+  "website": {
+    "ko": "https://pixel-ceo.web.app/",
+    "en": "https://pixel-ceo.web.app/en/",
+    "ja": "https://pixel-ceo.web.app/ja/"
+  },
+  "genre": ["Simulation", "Tycoon", "Business Management", "Indie", "Pixel Art"],
+  "languagesInGame": 12,
+  "industriesCount": 24,
+  "customProductsCount": 1536,
+  "uniqueStaffCount": 144,
+  "monetization": {
+    "freeToDownload": true,
+    "forcedInterstitialAds": false,
+    "bannerAds": false,
+    "optionalRewardedAds": true,
+    "canBuyInGameCashOrRevenue": false
+  },
+  "leagueSchedule": "Thu-Sun Global Market Cap League (Mon-Wed prep, best 3 of 4 daily settlements)",
+  "officialChannels": {
+    "youtube": "https://www.youtube.com/@playpixelceo",
+    "tiktok": "https://www.tiktok.com/@dylanyoonpixel",
+    "instagram": "https://www.instagram.com/dylanyoonpixel/",
+    "x": "https://x.com/dylanyoonpixel",
+    "threads": "https://www.threads.com/@dylanyoon0710"
+  },
+  "contact": "dylanyoon56@gmail.com"
+}

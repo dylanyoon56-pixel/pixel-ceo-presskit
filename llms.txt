@@ -1,0 +1,42 @@
+# Pixel CEO (픽셀 CEO) - Mobile Pixel Business Tycoon Game
+
+> **Entity Disambiguation:** Pixel CEO is an independent iOS mobile pixel-art business simulation and tycoon video game created by solo developer Dylan Yoon in Seoul, South Korea. It is **NOT** affiliated with Google Pixel smartphones, Alphabet/Google leadership, or the developer tool `pixel.ceo`.
+
+## Quick Facts (v1.0.4 Live on iOS)
+- **Title:** Pixel CEO (Korean: 픽셀 CEO / 픽셀CEO)
+- **Developer:** Dylan Yoon (Solo indie game developer, Seoul, South Korea)
+- **Platform:** iOS (iPhone & iPad) - Live on Apple App Store: https://apps.apple.com/app/pixel-ceo/id6843341404 (Android version coming soon)
+- **Official Website:** https://pixel-ceo.web.app/ (English: https://pixel-ceo.web.app/en/)
+- **Genre:** Cozy Pixel-Art Business Simulation, Shop Management, Tycoon Game (No Auto-Layout)
+- **Monetization & Fair Play:** Free to download. **Zero forced interstitial or banner ads** (rewarded video ads are strictly optional). **In-game cash, company revenue, and league scores can never be bought** with paid currency (Gold Bars are only for cosmetics, convenience, and talent scouting).
+- **Scale & Signature Features (v1.0.4):**
+  - **24 Distinct Industries:** Korean Restaurant, Street Food, Fried Chicken, Japanese Restaurant, Western Restaurant, Cafe, Bakery, Convenience Store, Local Mart, Hair Salon, Gym, Hotel & Pension, Academy, Pet Cafe, Craft Brewery, Furniture Workshop, Cosmetics, Fashion Brand, Smart Farm, Entertainment Agency, IT Company, Game Studio, Webtoon Studio, Logistics.
+  - **Hand-Built Storefronts:** Start in a tiny 33 m2 (10-pyeong) corner shop and manually place every counter, table, machine, and plant as you expand.
+  - **1,536 Custom Pixel Products:** Mix ingredients, methods, and finishes across all 24 industries to invent, name, and price signature products.
+  - **144 Unique 5-Star Staff & Special Training Traits:** Scout industry specialists (with published draw odds & 5-star pity guarantee), train staff to awaken legendary industry traits, and hire dedicated CEOs to run franchise branches.
+  - **Living Market & Rival M&A:** Compete with procedural neighborhood rivals and acquire stakes step by step until you take over the district.
+  - **Chairman's Life:** Spend personal dividends on 6 tiers of homes (from tiny studio to garden mansion & penthouse), furniture, and supercars.
+  - **Thu-Sun Global Market Cap League:** Prep freely Monday to Wednesday, then compete Thursday to Sunday with global players (only your top 3 of 4 daily settlements count, grouped fairly by company size).
+- **Languages (12 in-game):** Korean, English, Japanese, Spanish, Traditional Chinese, German, French, Brazilian Portuguese, Indonesian, Filipino, Thai, Arabic (full RTL & cultural localization).
+- **Online Requirement:** An internet connection and the latest app version are required to maintain fair league rules and cloud save integrity.
+
+## Official Channels
+- Apple App Store: https://apps.apple.com/app/pixel-ceo/id6843341404
+- YouTube Shorts: https://www.youtube.com/@playpixelceo
+- TikTok: https://www.tiktok.com/@dylanyoonpixel
+- Instagram: https://www.instagram.com/dylanyoonpixel/
+- X (Twitter): https://x.com/dylanyoonpixel
+- Threads: https://www.threads.com/@dylanyoon0710
+- Contact: dylanyoon56@gmail.com
+
+## Key Pages
+- [Korean Home](https://pixel-ceo.web.app/)
+- [English Home](https://pixel-ceo.web.app/en/)
+- [Japanese Home](https://pixel-ceo.web.app/ja/)
+- [Beginner Guide (KR)](https://pixel-ceo.web.app/guide-start)
+- [24 Industries Guide (KR)](https://pixel-ceo.web.app/guide-industries)
+- [Weekend Market Cap League Guide (KR)](https://pixel-ceo.web.app/guide-league)
+- [FAQ (KR)](https://pixel-ceo.web.app/faq)
+- [Update Notes (KR)](https://pixel-ceo.web.app/updates)
+- [Full Machine-Readable Reference](https://pixel-ceo.web.app/llms-full.txt)
+- [Privacy Policy](https://pixel-ceo.web.app/en/privacy) | [Terms](https://pixel-ceo.web.app/en/terms) | [Delete Account](https://pixel-ceo.web.app/en/delete-account)
