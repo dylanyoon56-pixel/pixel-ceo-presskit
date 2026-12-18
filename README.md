@@ -52,6 +52,8 @@
 ## Official Channels
 - **Apple App Store:** https://apps.apple.com/app/pixel-ceo/id6843341404
 - **Official Website:** https://pixel-ceo.web.app/en/
+- **itch.io Official Page:** https://dylanyoon.itch.io/pixel-ceo
+- **Official Dev Blog (Korean / Naver):** https://blog.naver.com/dylanyoon123
 - **YouTube Shorts:** https://www.youtube.com/@playpixelceo
 - **TikTok:** https://www.tiktok.com/@dylanyoonpixel
 - **Instagram:** https://www.instagram.com/dylanyoonpixel/
